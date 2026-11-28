@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:18:21.480Z",
+  "generated_at": "2026-11-28T13:19:18.082Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-11-28T13:18:11.937Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:1103": {
+      "kind": "problem",
+      "id": "1103",
+      "title": "Filter rows with WHERE",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1103",
+      "path": "problems/1103-filter-rows-with-where",
+      "first_solved_at": "2026-11-28T13:19:08.865Z",
+      "last_pushed_at": "2026-11-28T13:19:08.865Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
