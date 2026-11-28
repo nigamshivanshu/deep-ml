@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:17:28.795Z",
+  "generated_at": "2026-11-28T13:18:21.480Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-11-28T13:17:18.701Z",
       "language": "sql",
       "lines": 2
+    },
+    "problem:1102": {
+      "kind": "problem",
+      "id": "1102",
+      "title": "Select specific columns",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1102",
+      "path": "problems/1102-select-specific-columns",
+      "first_solved_at": "2026-11-28T13:18:11.937Z",
+      "last_pushed_at": "2026-11-28T13:18:11.937Z",
+      "language": "sql",
+      "lines": 4
     }
   }
 }
